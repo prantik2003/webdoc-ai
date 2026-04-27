@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+venv/
+.env
+flashrank_cache/
+test_docs/
+uploads/
+.DS_Store
+dist/
+build/

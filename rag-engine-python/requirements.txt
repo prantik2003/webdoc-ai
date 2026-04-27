@@ -1,0 +1,16 @@
+langchain
+langchain-google-genai
+langchain-pinecone
+pinecone
+fastapi
+uvicorn
+pydantic
+python-multipart
+tiktoken
+pypdf
+docx2txt
+python-pptx
+unstructured
+langchain-community
+python-dotenv
+flashrank
